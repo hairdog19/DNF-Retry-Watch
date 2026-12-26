@@ -1,4 +1,4 @@
-# 던파 재도전 알리미 1.2
+# 던파 오토헬 재도전 알리미 1.2
 
 [**Windows용 설치 ZIP 다운로드**](https://github.com/hairdog19/DNF-Retry-Watch/releases/download/v1.2/DNFRetryWatch-Windows.zip) · [릴리스와 파일 검증값](https://github.com/hairdog19/DNF-Retry-Watch/releases/tag/v1.2) · [한국어 사용설명서](던파_재도전_알리미_사용설명서.txt)
 
